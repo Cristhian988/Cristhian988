@@ -23,5 +23,5 @@ text{font-family:'JBM',monospace}
 @keyframes sweep{0%,55%{transform:translateX(-320px)}75%,100%{transform:translateX(900px)}}
 
 </style>
-<rect x="1" y="1" width="1278" height="78" rx="14" fill="#122C4F" stroke="#21426E" stroke-width="2"/><text x="40" y="50" font-size="22" fill="#F3F6FA">$ ls projects/</text>
+<rect x="1" y="1" width="1278" height="78" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/><text x="40" y="50" font-size="22" fill="#FBF3EC">$ ls projects/</text>
 </svg>
