@@ -60,13 +60,13 @@ const data = await readFile(join(here, "data", "github.json"), "utf8")
 const THEMES = {
   light: {
     name: "light",
-    card: "#F3F6FA", border: "#D5DEEA", text: "#0F1F36", sub: "#5A6B82",
-    pal: ["#E9EEF5", "#C4CFDE", "#7F92AB", "#2F4156", "#122C4F"],
+    card: "#FBF3EC", border: "#EAD3CC", text: "#1E0B0C", sub: "#7A5E5A",
+    pal: ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
   },
   dark: {
     name: "dark",
-    card: "#122C4F", border: "#21426E", text: "#F3F6FA", sub: "#A9B8CC",
-    pal: ["#0B1D36", "#1E3A60", "#2F4156", "#4F6A88", "#9DB3CC"],
+    card: "#140A0B", border: "#2E1A1C", text: "#FBF3EC", sub: "#A98F8B",
+    pal: ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
   },
 };
 const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
