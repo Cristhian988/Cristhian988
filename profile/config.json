@@ -1,0 +1,59 @@
+{
+  "username": "Cristhian988",
+  "name": "Criss",
+  "role": "Full-Stack Developer who builds e-commerce sites and apps",
+  "location": "Lima, Perú",
+  "about": [
+    "building ecommerce-ropa-urbana, an online urban clothing store",
+    "learning to plan and design systems at ISIL, and using Claude CLI and the Gemini API in my own projects",
+    "built ArtGallery (SwiftUI museum app) and Aroma (iPhone perfume app) in class",
+    "started Software Development at ISIL in August 2024"
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Prisma", "icon": "prisma" },
+    { "name": "Stripe", "icon": "stripe" },
+    { "name": "Clerk", "icon": "clerk" },
+    { "name": "Gemini API", "icon": "googlegemini" },
+    { "name": "SwiftUI", "icon": "swift" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Claude", "icon": "claude" }
+  ],
+  "projects": [
+    {
+      "name": "ecommerce-ropa-urbana",
+      "url": "https://github.com/Cristhian988/ecommerce-ropa-urbana",
+      "description": "An online urban clothing store with accounts, cart and payments",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Stripe", "PostgreSQL"]
+    },
+    {
+      "name": "gym-ai-planner-course",
+      "url": "https://github.com/Cristhian988/gym-ai-planner-course",
+      "description": "A gym planner that uses AI to build training plans",
+      "language": "TypeScript",
+      "tags": ["React", "MongoDB", "AI"]
+    },
+    {
+      "name": "ecommerce-fullstack",
+      "url": "https://github.com/Cristhian988/ecommerce-fullstack",
+      "description": "A full-stack e-commerce app with a React frontend and a Node backend",
+      "language": "TypeScript",
+      "tags": ["React", "MongoDB"]
+    }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/criss.98_/", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/Cristhian988", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/cristhian-escriba", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:crissfx28@gmail.com", "icon": "gmail" }
+  ]
+}

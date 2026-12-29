@@ -1,70 +1,41 @@
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" alt="Header: Criss, Full-Stack Developer who builds e-commerce sites and apps, Lima, Perú" width="100%"></picture>
+</p>
 
-Hey there! 👋🏻
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="About: building ecommerce-ropa-urbana, an online urban clothing store; learning to plan and design systems at ISIL, and using Claude CLI and the Gemini API in my own projects; built ArtGallery (SwiftUI museum app) and Aroma (iPhone perfume app) in class; started Software Development at ISIL in August 2024" width="100%"></picture>
+</p>
 
-I’m Cristhian, a **Full-Stack Developer** based in Lima.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Stack: JavaScript, TypeScript, React, Next.js, Node.js, MongoDB, PostgreSQL, Prisma, Stripe, Clerk, Gemini API, SwiftUI, Git, GitHub, Figma, Claude" width="100%"></picture>
+</p>
 
-I love taking ideas and building them into productive, creative, and innovative applications.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="Stats: 120 commits, 8 pull requests, 3 issues, 4 stars, 9 repos (sample data)" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Languages: TypeScript 55%, JavaScript 25%, Swift 12%, CSS 8% (sample data)" width="49%"></picture>
+</p>
 
-My main tech stack is **MERN Full-Stack JavaScript and TypeScript**. My essential tools are **Figma**, **VS Code**, <br>
-**Notion**, and the **Claude CLI** for productivity.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Streak: 1490 contributions in the last year, longest streak 16 days (sample data)" width="100%"></picture>
+</p>
 
-📬 **Let's Connect!**<br>
-**I'm actively seeking opportunities and collaborations!** <br>
-Reach out to me at: **crissfx28@gmail.com**
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img src="profile/cards/projects-heading-light.svg" alt="Projects" width="100%"></picture>
+</p>
 
-✨ **Fun Facts**
-* I love watch videos, playing videogames, and listening to music.
-* My escape is playing the guitar 🎸.
+<p align="center">
+  <a href="https://github.com/Cristhian988/ecommerce-ropa-urbana"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" alt="ecommerce-ropa-urbana: An online urban clothing store with accounts, cart and payments" width="49%"></picture></a>
+  <a href="https://github.com/Cristhian988/gym-ai-planner-course"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" alt="gym-ai-planner-course: A gym planner that uses AI to build training plans" width="49%"></picture></a>
+  <a href="https://github.com/Cristhian988/ecommerce-fullstack"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" alt="ecommerce-fullstack: A full-stack e-commerce app with a React frontend and a Node backend" width="49%"></picture></a>
+</p>
 
-<br><br>
+<p align="center">
+  <a href="https://www.instagram.com/criss.98_/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="Instagram" width="23%"></picture></a>
+  <a href="https://github.com/Cristhian988"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="GitHub" width="23%"></picture></a>
+  <a href="https://www.linkedin.com/in/cristhian-escriba"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="LinkedIn" width="23%"></picture></a>
+  <a href="mailto:crissfx28@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" alt="Email" width="23%"></picture></a>
+</p>
 
-## Tech Stack
-
-<table>
-  <tr>
-    <th>Programming languages</th>
-    <th>Frontend</th>
-    <th>Backend</th>
-  </tr>
-  <tr>
-    <td>
-        <img alt="Javascript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/><br>
-        <img alt="Typescript" src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white"/>
-    </td>
-    <td>
-      <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB">
-      <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white">
-      <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white">
-      <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white">
-      <img src="https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white"><br>
-      <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white">
-      <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white">
-      </td>
-     <td>
-           <img alt="Javascript" src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/><br>
-            <img alt="Typescript" src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"/>
-        </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th>Databases</th>
-    <th>Dev Tools</th>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"><br>
-      <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white">
-      </td>
-      <td>
-        <img alt="Javascript" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-        <img alt="Typescript" src="https://img.shields.io/badge/Xampp-F37623?style=for-the-badge&logo=xampp&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white">
-        <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white">
-        <img alt="Javascript" src="https://img.shields.io/badge/-Stackoverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white"/>
-    </td>
-  </tr>
-</table>
-
-
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="Footer: git push origin main, Everything up-to-date" width="100%"></picture>
+</p>
