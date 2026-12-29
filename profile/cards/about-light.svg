@@ -23,17 +23,17 @@ text{font-family:'JBM',monospace}
 @keyframes sweep{0%,55%{transform:translateX(-320px)}75%,100%{transform:translateX(900px)}}
 
 </style>
-<rect x="1" y="1" width="1278" height="328" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/><text x="40" y="40" font-size="16" fill="#7A5E5A">$ git log --graph --oneline main</text><path class="draw" pathLength="1" style="--d:0.2s" d="M60 90 L60 246" fill="none" stroke="#E1141A" stroke-width="3" stroke-dasharray="1"/><g class="fade" style="--d:0.200s">
-      <circle cx="60" cy="90" r="7" fill="#E1141A"/>
-      <text x="86" y="95" font-size="14" fill="#1E0B0C"><tspan fill="#E1141A">4f64e14</tspan>  <tspan fill="#E1141A">(HEAD -> main)</tspan> building ecommerce-ropa-urbana, an online urban clothing store</text>
+<rect x="1" y="1" width="1278" height="328" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/><text x="40" y="40" font-size="16" fill="#7A5E5A">$ git log --graph --oneline main</text><path class="draw" pathLength="1" style="--d:0.2s" d="M60 90 L60 246" fill="none" stroke="#2F4156" stroke-width="3" stroke-dasharray="1"/><g class="fade" style="--d:0.200s">
+      <circle cx="60" cy="90" r="7" fill="#2F4156"/>
+      <text x="86" y="95" font-size="14" fill="#1E0B0C"><tspan fill="#2F4156">4f64e14</tspan>  <tspan fill="#2F4156">(HEAD -> main)</tspan> building ecommerce-ropa-urbana, an online urban clothing store</text>
       <text x="1220" y="95" text-anchor="end" font-size="14" fill="#7A5E5A">today</text></g><g class="fade" style="--d:0.700s">
-      <circle cx="60" cy="142" r="7" fill="#E1141A"/>
-      <text x="86" y="147" font-size="14" fill="#1E0B0C"><tspan fill="#E1141A">0482bf2</tspan>  learning to plan and design systems at ISIL, and using Claude CLI and the Gemini API in my own projects</text>
+      <circle cx="60" cy="142" r="7" fill="#2F4156"/>
+      <text x="86" y="147" font-size="14" fill="#1E0B0C"><tspan fill="#2F4156">0482bf2</tspan>  learning to plan and design systems at ISIL, and using Claude CLI and the Gemini API in my own projects</text>
       <text x="1220" y="147" text-anchor="end" font-size="14" fill="#7A5E5A">this week</text></g><g class="fade" style="--d:1.200s">
-      <circle cx="60" cy="194" r="7" fill="#E1141A"/>
-      <text x="86" y="199" font-size="14" fill="#1E0B0C"><tspan fill="#E1141A">e652f18</tspan>  built ArtGallery (SwiftUI museum app) and Aroma (iPhone perfume app) in class</text>
+      <circle cx="60" cy="194" r="7" fill="#2F4156"/>
+      <text x="86" y="199" font-size="14" fill="#1E0B0C"><tspan fill="#2F4156">e652f18</tspan>  built ArtGallery (SwiftUI museum app) and Aroma (iPhone perfume app) in class</text>
       <text x="1220" y="199" text-anchor="end" font-size="14" fill="#7A5E5A">last month</text></g><g class="fade" style="--d:1.700s">
-      <circle cx="60" cy="246" r="7" fill="#E1141A"/>
-      <text x="86" y="251" font-size="14" fill="#1E0B0C"><tspan fill="#E1141A">ac42657</tspan>  started Software Development at ISIL in August 2024</text>
+      <circle cx="60" cy="246" r="7" fill="#2F4156"/>
+      <text x="86" y="251" font-size="14" fill="#1E0B0C"><tspan fill="#2F4156">ac42657</tspan>  started Software Development at ISIL in August 2024</text>
       <text x="1220" y="251" text-anchor="end" font-size="14" fill="#7A5E5A">Aug 2024</text></g>
 </svg>
